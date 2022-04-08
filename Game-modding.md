@@ -1,4 +1,4 @@
-# **Find out how to create custom aim rectangles to be used ingame.**
+# **How to make custom aim rectangles.**
 
 ***
 
