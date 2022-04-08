@@ -1,11 +1,9 @@
-***
 # **How to get newest game versions**
 
 call this url to get newest versions of the AosMulti build, Aos launcher and AttackOnTitanVR:Slavka build
 `https://attackonscore.com/aoslauncher/checkversion.php` <br>
 Responds is a string formated as a json. In C# use `Newtonsoft.Json` in order to convert string to json object. For the AOS launcher just use the `GetNewestVersion()` function.
-***
-***
+
 # **How to download files from website**
 
 you need to set some options in the url to recive the correct file. Base URL is `https://attackonscore.com/aoslauncher/checkversion.php?platform=` <br> 
